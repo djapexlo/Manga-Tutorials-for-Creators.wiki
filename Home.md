@@ -1,3 +1,5 @@
+***This guide is still WIP***
+
 Use this guide just for the first couple of times you create your own Manga! This guide should be used just as an introduction on how to make manga if you have 0 experience.
 And after you have done it a couple of times using this guide, don't be scared to experiment.
 
