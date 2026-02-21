@@ -11,6 +11,6 @@ Thank you and enjoy the journey!
 1. [Intro](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/1.-Intro)
 2. [Process of creating a Manga](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/2.-Process-of-Creating-a-Manga)
 3. [Traditional, Digital or Hybrid](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/3.-Traditional,-Digital-or-Hybrid)
-4. [Worldbuilding](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/4.-Worldbuilding)
+4. [Manga Cover](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/4.-Manga-Cover)
 5. [Character Sheet](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/5.-Character-Sheet)
 9. [Exercises and Reccomendations](https://github.com/djapexlo/Manga-Tutorials-for-Creators/wiki/9.-Exercises-and-Reccomendations)
