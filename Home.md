@@ -1,4 +1,7 @@
-Use this guide just for the first couple of times you create your own Manga! This guide should be used just as an introduction on how to make manga if you have 0 experience. And after you have done it a couple of times using this guide, don't be scared to experiment. In fact I encourage you to step away from this guide.
+Use this guide just for the first couple of times you create your own Manga! This guide should be used just as an introduction on how to make manga if you have 0 experience.
+And after you have done it a couple of times using this guide, don't be scared to experiment.
+
+In fact I encourage you to step away from this guide.
 Just don't forget to share your findings and method with other people, so we can all grow as the artists!
 
 Thank you and enjoy the journey!
